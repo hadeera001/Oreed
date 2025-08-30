@@ -1,0 +1,9 @@
+<suite name="AutomationSuite" parallel="false" verbose="1" preserve-order="true">
+  <test name="FullRun">
+    <classes>
+      <class name="Tests.CoursePlanTypesTest"/>
+      <class name="Tests.CategoriesTest"/>
+      <class name="Tests.ActivityTypesTest"/>
+    </classes>
+  </test>
+</suite>
